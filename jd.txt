@@ -1,65 +1,46 @@
-Nicholas and Company
+Loancrate
 
+Position              Senior/Staff Software Engineer
+Location             Remote
+Duration             Full Time Permanent
+Interview           Virtual
+Client                  Loancrate
 
-https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=958067c6-26d0-41f1-8d53-18b1e4c9dc0c&ccId=19000101_000002&jobId=588697&lang=en_US
+Requirement
 
-Sr. Cloud Integration Architect
-Regular Full Time
-Entry Level
-Salt Lake City, UT, US
-Today
-Requisition ID: 1555
+7 -​ 25 years of experience as a Staff/Senior Software Engineer with full-​stack web app development from design through deployment.​ Minimum 5 years of being a Senior-​level engineer
+ Strong proficiency in TypeScript with clear examples of complex system/products they've built hands-​on recently on their resume
+Designing and scaling complex relational DB schemas
+Fintech companies is a plus
+Experience in high-​growth tech startups/companies (VC-​backed or FAANG)
+Startup experience is strongly preferred, but not strictly required.
+Work experience
 
-Apply
-Salary Range:
-$140,000.00 To $195,000.00 Annually
-Sr. Cloud Integration Architect
+Worked at a tech company where software was the product (high-​growth tech startups like Ramp,​ not non-​tech industries like retail banking)
+Experience in high-​growth tech startups/companies (VC-​backed or FAANG)
+Designing and scaling complex relational DB schemas
+Fintech companies is a plus
+Hard skills
 
-Were hiring a hands-on Integration Architect to design, build, and operate enterprise-grade APIs and integrations on AWS. This role supports both AWS serverless and server-based/container API implementations, including Lambda/API Gateway/Step Functions and EKS/ECS-hosted Node.js/Python Services. You will also lead iPaaS is acceptable. You must be ready to learn Boomi quickly and lead Boomi integration delivery after joining.
+Strong proficiency in TypeScript with clear examples of complex system/products they've built hands-​on recently on their resume
+ Scaling high-​throughput distributed systems in the cloud with AWS and Terraform
+ React on the frontend,​ Node/Express on the backend (running inside Docker),​ GraphQL/Apollo on both sides,​ and Postgres as our database.​
+Familiarity with modern AI product development lifecycles (evals,​ experiment design,​ dataset curation,​ etc).​
+SRE-​oriented mindset (reliable,​ observable,​ low-​toil infra)
+Soft skills
 
-Apply at: http://www.nicholasandco.com/join-our-team
+Keen eye for security risks
+Miscellaneous
+Ability to work remotely within the U.​S.​ time zones.​
+Long tenure and progression in roles (2+ years) within the same company
+Active GitHub is a strong plus
+Side projects
+Traits to avoid
 
-Schedule: Remote: Monday- Friday 8:00 AM-5:00 PM. This is a salaried role schedule may change due to business demands.
-
-Pay: $140,000-$195,000 based on experience
-
-Responsibilities:
-
-Architect and deliver enterprise integration solutions across SaaS, on-perm, and cloud systems using AWS-native patterns and an iPaaS platform (Boomi is our strategic platform).
-Design and implement REST APIs and integration services using a mix of:
-
-Serverless: API Gateway + Lambda, Step Functions for orchestration.
-Container/server-based: Node.js/Python APIs running on EKS and/or ECS.
-Build and operate containerized services:
-
-Create/maintain Docker images and deployment manifests.
-Support ingress/routing and service-to-service communication.
-Implement scalability, health checks, rollouts, and reliability patterns.
-Lead iPaas integration delivery (platform-agnostic initially): process design, mapping/transforms, connector usage, error handling, retries, and operational support.
-Ramp up on Boomi and become the technical lead for Boomi integrations: establish patterns, governance, and reusable components.
-Define and enforce integration standards: API design guidelines, versioning, documentation (OpenAPI), canonical models (when applicable), and integration SLAs/SLOs.
-Implement security best practices for APIs and integrations (OAuth2/OIDC,JWT, IAM, secrets management, encryption).
-Drive observability and operational readiness: logs/metrics/tracing, dashboards, alerts, runbooks, and incident response support.
-Establish/strengthen/CI/CD and IaC for serverless and container-based workloads and improve developer enablement with templates and shared libraries.
-Mentor engineers, lead design/code reviews, and act as a technical authority for enterprise integration.
-Requirements:
-
-At least 7 years of experience in software engineering with strong experience in enterprise integration and distributed systems.
-Previous experience building secure systems and integrations: IAM, OAuth2/OIDC, JWT, secrets management.
-Previous iPaaS experience in any major platform (e.g. MuleSoft, informatica, Workato, SnapLogic, Azure Integration Services, TIBCO, Jitterbit, etc.).
-Previous experience with Kubernetes and/or ECS operational fundamentals:
-Deployments/services/ingress (Kubernetes) or task definitions/services (ECS).
-Scaling, rollout strategies, health checks, and production support.
-Previous experience building and supporting AWS-based APIs across both paradigms:
-Serverless: Lambda, API Gateway, Step Functions (as needed)
-Containers: EKS and/or ECS (Fargate or EC2), Docker
-Strong development skills in Node.js and Python (preferred/optional depending on team needs).
-Ability to learn new platforms quickly and lead delivery after ramp-up (Boomi).
-Strong API and integration design skills: OpenAPI/contract thinking, versioning, idempotency, resiliency, and backward compatibility.
-Preferred:
-
-Prior Boomi AtomSphere experience
-Previous experience with API gateway patterns and Kubernetes add-ons (ALB ingress controller/NGINX, service mesh).
-Event-driven architecture and messaging (SNS/SQS, EventBridge, Kafka).
-Observaility tooling: CloudWatch, X-Ray, OpenTelemetry, Newrelic, Splunk, IaC+CI/CD: Terraform/CloudFormation/CDK; GitHub Actions/Jenkins/ArgoCD.
-Full-stack background (frontend+bnackend) and strong product/application engineering instincts.
+Frequent job-​hopping (more than two jobs of a year or less tenure).​
+Those seeking/asking about work-​life balance
+Experience working at banks (JPM,​ Goldman Sachs,​ Capital One,​ etc.​)
+Those currently out of work
+Resumes with keywords bolded
+Traditional career managers
+People who have only founded -​ important to have seen good at scale and worked with a strong team

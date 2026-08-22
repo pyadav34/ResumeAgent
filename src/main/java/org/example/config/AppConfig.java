@@ -50,7 +50,11 @@ public class AppConfig {
     public static final String OUTPUT_BASE_DIR = System.getProperty("user.home") + "/clauderesume";
     public static final String RENDER_SCRIPT   = "render/render.js";
     public static final String STYLE           = "classic";
-    public static final int    MAX_BULLETS     = 13;
+    public static final int    MAX_BULLETS     = 15;
+    // Floor on selected bullets per employer when that many exist — pass 1 (coverage) and pass 2
+    // (score-threshold fill) alone can leave an employer under-represented if few of its bullets
+    // clear the score threshold or claim a requirement.
+    public static final int    MIN_BULLETS     = 6;
     public static final int    MAX_LOOP_ITER   = 3;
     public static final int    SCORE_THRESHOLD = 6;
 }

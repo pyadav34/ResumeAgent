@@ -37,6 +37,9 @@ public class PromptTemplates {
                 - "LOW": explicitly called out as nice-to-have or bonus
 
                 Return a JSON array. Each item must have:
+                  "keyword": a short (1-4 word) canonical skill, technology, or qualification term
+                    taken verbatim from the JD, suitable for literal text search in a resume
+                    (e.g. "Kubernetes", "CI/CD", "distributed systems", "Node.js")
                   "description": a concise requirement (10-20 words)
                   "priority": "HIGH", "MED", or "LOW"
 
@@ -78,11 +81,14 @@ public class PromptTemplates {
     // Shared, byte-identical text reused across every employer's bullet-scoring call within a
     // run — a caller passes this as the `cacheablePrefix` to LlmClient.call(system,
     // cacheablePrefix, rest) so Anthropic bills it once per cache window instead of once per call.
+    // Requirements are numbered so scoreBullets' "covers" field can reference them by index —
+    // the same numbering is reused across every employer's call in a run since `requirements`
+    // never changes mid-run, so indices stay valid wherever they're consumed.
     public static String requirementsBlock(List<JobRequirement> requirements) {
-        String reqs = requirements.stream()
-                .map(r -> "- [" + r.priority() + "] " + r.description())
+        String reqs = IntStream.range(0, requirements.size())
+                .mapToObj(i -> i + ": [" + requirements.get(i).priority() + "] " + requirements.get(i).description())
                 .collect(Collectors.joining("\n"));
-        return "Job Requirements:\n" + reqs;
+        return "Job Requirements (indexed):\n" + reqs;
     }
 
     public static String scoreBullets(String companyName, List<String> bullets, int rewriteThreshold) {
@@ -92,13 +98,20 @@ public class PromptTemplates {
         return """
 
                 Score each resume bullet for relevance to the job requirements above,
-                and also rewrite bullets that clear the rewrite threshold below to be
-                more human-like and simpler, matching the wording of the job requirement
-                each one best addresses.
+                identify which specific requirements each bullet covers, and also rewrite
+                bullets that clear the rewrite threshold below to be more human-like and
+                simpler, matching the wording of the job requirement each one best addresses.
 
                 SCORING:
                 - Score 0-10 (10 = directly addresses a HIGH priority requirement).
                 - Give score >= 6 to bullets that meaningfully cover any requirement.
+
+                COVERAGE:
+                - "covers": array of the 0-based indices from the numbered Job Requirements
+                  list above that this bullet meaningfully and substantively addresses, even
+                  if it uses different wording than the requirement text.
+                - Only include an index if the bullet's actual content genuinely supports that
+                  requirement — do not force a match. Omit the key or use an empty array if none apply.
 
                 REWRITE RULES:
                 - Only include a "rewritten" field for bullets scoring >= """ + rewriteThreshold + """
@@ -115,7 +128,7 @@ public class PromptTemplates {
                 Bullets:
                 """ + indexedBullets + """
 
-                Return ONLY a JSON array: [{"index": N, "score": N, "covers": ["requirement text"], "rewritten": "simplified human-like version of the bullet (omit this key for low-scoring bullets)"}]
+                Return ONLY a JSON array: [{"index": N, "score": N, "covers": [R, ...], "rewritten": "simplified human-like version of the bullet (omit this key for low-scoring bullets)"}]
                 Include an entry for every bullet index from 0 to """ + (bullets.size() - 1) + ".";
     }
 

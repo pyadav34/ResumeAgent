@@ -38,7 +38,7 @@ public class CompetencyReorderer {
     private List<String> keywordsFor(List<JobRequirement> requirements, JobRequirement.Priority priority) {
         return requirements.stream()
                 .filter(r -> r.priority() == priority)
-                .map(r -> r.description().toLowerCase())
+                .map(r -> r.keyword().toLowerCase())
                 .toList();
     }
 

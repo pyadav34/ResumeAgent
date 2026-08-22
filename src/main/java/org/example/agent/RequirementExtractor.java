@@ -28,6 +28,7 @@ public class RequirementExtractor {
         return items.stream()
                 .map(m -> new JobRequirement(
                         m.get("description"),
+                        m.getOrDefault("keyword", m.get("description")),
                         parsePriority(m.getOrDefault("priority", "LOW"))))
                 .toList();
     }

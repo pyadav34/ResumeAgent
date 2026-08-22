@@ -24,10 +24,7 @@ const HARDCODED_EDUCATION = [
     coursework:
       "Coursework: Software Architecture, Algorithms, Big Data, Machine Learning, Reinforcement Learning",
   },
-  {
-    boldPrefix: "B.Tech, Electronics & Communication Engineering",
-    rest: " — NIT Jaipur, India",
-  },
+
 ];
 
 const HARDCODED_CERTIFICATIONS = [
